@@ -1,6 +1,6 @@
 [project]
 site_url = "https://www.example.com/"
-site_name = "Text Site"
+site_name = "Hairong"
 # site_description = "Text hub."
 # site_author = "Hairong Yin"
 
@@ -9,11 +9,16 @@ site_name = "Text Site"
 # repo_url = "https://github.com/user/repo"
 # repo_name = "user/repo"
 # edit_uri = "edit/main/docs/"
+extra_javascript = [
+  "docs/javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
+
 
 nav = [
-    {"Text Site" = "index.md"},
-  { "Get started" = "index0.md" },
-  { "Markdown in 5min" = "markdown.md" },
+    {"Physics" = "index.md"},
+    { "Physical Resources" = "markdown.md" },
+  { "Web Maintenence Resources" = "index0.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
