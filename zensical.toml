@@ -1,10 +1,10 @@
 [project]
-site_url = "https://www.example.com/"
+site_url = "https://hairong.ziyuanyin.com/"
 site_name = "Hairong"
 # site_description = "Text hub."
-# site_author = "Hairong Yin"
+site_author = "Hairong Yin"
 
-# copyright = "Copyright &copy; 2026 Hairong Yin"
+copyright = "Copyright &copy; 2026 Hairong Yin"
 
 # repo_url = "https://github.com/user/repo"
 # repo_name = "user/repo"
