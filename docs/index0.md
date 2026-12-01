@@ -169,6 +169,17 @@ $$
 
 > Go to [documentation](https://zensical.org/docs/authoring/tooltips/)
 
-[Hover me][example]
+>Go to [Hover me]: https://example.com "I'm a tooltip!"
+     
 
-  [example]: https://example.com "I'm a tooltip!"
+
+# Git Commands
+```
+git init
+(.gitignore [*, foldername/, filename])
+git add .
+git commit -m "versionname"
+git branch -M main (github uses main as master)
+git remote add origin https://```
+git push -u origin main
+```
