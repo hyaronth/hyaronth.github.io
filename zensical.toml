@@ -9,10 +9,6 @@ copyright = "Copyright &copy; 2026 Hairong Yin"
 # repo_url = "https://github.com/user/repo"
 # repo_name = "user/repo"
 # edit_uri = "edit/main/docs/"
-extra_javascript = [
-  "docs/javascripts/mathjax.js",
-  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
-]
 
 
 nav = [
@@ -24,7 +20,10 @@ nav = [
 ]
 
 extra_css = ["stylesheets/extra.css"]
-# extra_javascript = ["javascripts/extra.js"]
+extra_javascript = [
+  "docs/javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
 
 [project.theme]
 # variant = "classic"
