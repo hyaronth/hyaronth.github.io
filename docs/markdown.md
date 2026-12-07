@@ -3,6 +3,28 @@ icon: lucide/rocket
 ---
 
 # The Resources I Recently Care
+## The trajectories of quantum particles
+>Go to [2026-An Introduction to Monitored Quantum Systems and Quantum Trajectories: Spectrum, Typicality, and Phases ](https://academic.oup.com/ptep/article/2026/5/052A01/8530537)
+
+>Go to [2016-Experimental nonlocal and surreal Bohmian trajectories](https://www.science.org/doi/10.1126/sciadv.1501466)
+
+>Go to [2023-Observation of Bohm trajectories and quantum potentials of classical waves](https://iopscience.iop.org/article/10.1088/1402-4896/acb408)
+
+>Go to [2023-Measurements of Bohmian Trajectories](https://opg.optica.org/abstract.cfm?uri=eqec-2023-ea_p_1)
+
+>Go to [2023-Bohmian mechanics of the three-slit experiment
+in the linear potential](https://link.springer.com/content/pdf/10.1140/epjs/s11734-023-01044-8.pdf)
+
+>Go to [2018-Quantum Trajectories: Real or Surreal?](file:///home/hairong/Downloads/entropy-20-00353.pdf)
+
+
+>Go to [2011-Observing the Average Trajectories of Single Photons in a Two-Slit Interferometer](https://www.researchgate.net/publication/51187205_Observing_the_Average_Trajectories_of_Single_Photons_in_a_Two-Slit_Interferometer)
+
+>Go to [2022-Relativistic Bohmian trajectories of photons via weak measurements](https://www.nature.com/articles/s41467-022-31608-6)
+
+>Go to [2022-Time-of-Flight Quantum Tomography of Single Atom Motion](https://arxiv.org/html/2203.03053)
+
+>Go to [2025-Attosecond Clocking and Control of Strong Field Quantum Trajectories](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.073201)
 
 ## Negative time issue
 >Go to [Hidden Variables in Quantum Mechanics: A Journey Into de Broglie-Bohm Pilot-Wave](https://arxiv.org/pdf/2608.18829)
