@@ -4,7 +4,21 @@ icon: lucide/rocket
 
 # The Resources I Recently Care
 ## The trajectories of quantum particles
+### The trajectories of state envolution
 >Go to [2026-An Introduction to Monitored Quantum Systems and Quantum Trajectories: Spectrum, Typicality, and Phases ](https://academic.oup.com/ptep/article/2026/5/052A01/8530537)
+
+>Go to [2022-Time-of-Flight Quantum Tomography of Single Atom Motion](https://arxiv.org/html/2203.03053)
+
+>Go to [2025-Attosecond Clocking and Control of Strong Field Quantum Trajectories](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.073201)
+
+### The Bohmian trajectory
+>Go to [2003-On some early objections to Bohm’s theory](https://publish.uwo.ca/%7Ewmyrvold/Bohm.pdf)
+
+>Go to [2019-Overview of Bohmian Mechanics](https://arxiv.org/pdf/1206.1084)
+
+>Go to [2020-Overview of Bohmian Mechanics and its extensions](https://www.imperial.ac.uk/media/imperial-college/research-centres-and-groups/theoretical-physics/msc/dissertations/2020/Hoi-Wai-Lai-Dissertation.pdf)
+
+>Go to [1951-A Suggested Interpretation of the Quantum Theory in Tel@as of "Hidden" Variables. I](https://cqi.inf.usi.ch/qic/bohm1.pdf)
 
 >Go to [2016-Experimental nonlocal and surreal Bohmian trajectories](https://www.science.org/doi/10.1126/sciadv.1501466)
 
@@ -17,14 +31,11 @@ in the linear potential](https://link.springer.com/content/pdf/10.1140/epjs/s117
 
 >Go to [2018-Quantum Trajectories: Real or Surreal?](file:///home/hairong/Downloads/entropy-20-00353.pdf)
 
-
 >Go to [2011-Observing the Average Trajectories of Single Photons in a Two-Slit Interferometer](https://www.researchgate.net/publication/51187205_Observing_the_Average_Trajectories_of_Single_Photons_in_a_Two-Slit_Interferometer)
 
 >Go to [2022-Relativistic Bohmian trajectories of photons via weak measurements](https://www.nature.com/articles/s41467-022-31608-6)
 
->Go to [2022-Time-of-Flight Quantum Tomography of Single Atom Motion](https://arxiv.org/html/2203.03053)
 
->Go to [2025-Attosecond Clocking and Control of Strong Field Quantum Trajectories](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.073201)
 
 ## Negative time issue
 >Go to [Hidden Variables in Quantum Mechanics: A Journey Into de Broglie-Bohm Pilot-Wave](https://arxiv.org/pdf/2608.18829)
@@ -59,7 +70,7 @@ in the linear potential](https://link.springer.com/content/pdf/10.1140/epjs/s117
 
 
 
-## Reversed physics, Lagrangian and Hamiltonian
+## Reverse physics, Lagrangian and Hamiltonian
 
 >Go to [Assumptions of Physics](https://assumptionsofphysics.org/learn.html)
 
