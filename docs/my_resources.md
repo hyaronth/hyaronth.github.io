@@ -5,7 +5,8 @@ icon: lucide/rocket
 # The Resources I Recently Care
 ## The trajectories of quantum particles
 ### The trajectories of state envolution
->Go to [2026-An Introduction to Monitored Quantum Systems and Quantum Trajectories: Spectrum, Typicality, and Phases ](https://academic.oup.com/ptep/article/2026/5/052A01/8530537)
+>Go to [2026-An Introduction to Monitored Quantum Systems and Quantum Trajectories: Spectrum, Typicality, and Phases ](https://academic.oup.com/ptep/article/2026/5/052A01/8530537);
+<a href="assets/An_introduction_to_monitored_quantum_systems_and_quantum_trajectories.pdf" class="md-button-small">Read</a>
 
 >Go to [2022-Time-of-Flight Quantum Tomography of Single Atom Motion](https://arxiv.org/html/2203.03053)
 

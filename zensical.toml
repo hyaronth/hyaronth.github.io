@@ -15,8 +15,8 @@ nav = [
     {"Home" = "index.md"},
     {"The Origination of Quantum Probability" = "the-origination-of-quantum-probability.md"},
     {"EM Wave Sensing Using Rydberg Atoms" = "em-sensing-using-rydberg-atoms.md"},
-    { "Research Resources" = "markdown.md" },
-  { "Web Maintenence Resources" = "index0.md" },
+    { "Research Resources" = "my_resources.md" },
+  { "Web Maintenence Resources" = "zensical_get_started.md" },
 ]
 
 extra_css = ["stylesheets/extra.css"]

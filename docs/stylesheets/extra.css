@@ -31,6 +31,17 @@
     border-right-width: 0px;
 }
 
+:root .md-button-small,
+:root details
+{
+    border-radius: 0px;
+    border-style: solid;
+    border-color: var(--md-default-fg-color--lightest);
+    border-top-width: 4px;
+    border-bottom-width: 4px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+}
 
 /*----------------------------------------------------------------------------*/
 /* Zensical template customization */
